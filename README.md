@@ -5,4 +5,4 @@
 | Исполнитель и трек ↗ | Таймкод | Настроение | Идея для видео | Статус |
 | --- | --- | --- | --- | --- |
 | [Faouzia — UNETHICAL (EPIC Orchestral Version, Instrumental)](https://www.youtube.com/watch?v=f07gWPZ5pjI) | — | — | **Главная музыкальная тема.** С неё началась идея поездки вокруг Ирландии. | 🟢 Не использовано |
-| [Miraculous S7 — «Emotion» (Humming Soundtrack, 30 минут)](https://www.youtube.com/watch?v=8libaLdwIoQ) | — | Эмоциональная | Промокнуть под дождём, а потом зайти в какую-нибудь прачечную и высушить одежду. | 🟢 Не использовано |
+| [Miraculous S7 — «Emotion» (Humming Soundtrack, 30 минут)](https://www.youtube.com/watch?v=8libaLdwIoQ) | — | Эмоциональная | Эмоциональная тема, зрительная ассоциация - промокание под дождём и потом высушивание в какой-нибудь прачечной | 🟢 Не использовано |
